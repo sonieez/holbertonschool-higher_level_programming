@@ -11,4 +11,5 @@ if last_digit > 5:
 elif last_digit == 0:
     print(text, "{} is {} and is 0".format(number, last_digit))
 else:
-    print(text, "{} is {} and is less than 6 and not 0".format(number, last_digit))
+    print(text, "{} is {} and is less than 6 and not 0".format(
+        number, last_digit))
